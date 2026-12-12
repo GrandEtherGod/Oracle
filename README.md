@@ -1,3 +1,5 @@
+> **Superseded.** This README is a copy of the [Quantum](https://github.com/GrandEtherGod/Quantum) README, and the repository holds no other code of its own. Use Quantum for the project, and `oracle-live-brain` for the Oracle Live Brain hook.
+
 # # Quantum — LOOM × VERATH
 
 **The development of ASI and AGI systems — built as a governed, auditable substrate first, and an intelligence second.**
